@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 40px 16px;
+  background: linear-gradient(135deg, #4a90e2, #7b5fd6);
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;            /* centers the card */
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333333;
+}
+
+.search {
+  display: flex;
+  gap: 8px;
+}
+
+#cityinput {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+#cityinput:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+#searchbtn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #4a90e2;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#searchbtn:hover {
+  background: #357abd;
+}
+
+#status {
+  min-height: 24px;
+  margin: 16px 0 8px;
+  color: #666666;
+}
+
+#result {
+  display: block;            /* result sits below the search, not beside it */
+  padding: 16px;
+  margin-top: 8px;
+  background: #f0f6ff;
+  border-radius: 12px;
+}
+
+#result:empty {
+  display: none;             /* hide the box when there is no weather */
+}
+
+#result p {
+  font-size: 1.1rem;
+  color: #555555;
+  margin-bottom: 6px;
+}
+
+#result p:first-child {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #333333;
+}
